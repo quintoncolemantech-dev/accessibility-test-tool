@@ -1,0 +1,15 @@
+{
+  "name": "accessibility-test-tool",
+  "version": "1.0.0",
+  "description": "One-command WCAG 2.2 AA check with Playwright and axe-core at desktop, 200% zoom and 320px reflow.",
+  "scripts": {
+    "check:before": "node src/check.js site/before.html",
+    "check:after": "node src/check.js site/after.html",
+    "test": "node src/check.js site/after.html"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "playwright": "^1.49.0"
+  }
+}
