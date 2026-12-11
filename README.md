@@ -2,7 +2,11 @@
 
 Checks a web page against WCAG 2.2 AA with Playwright and axe-core at three widths: desktop (1280 px), 200% zoom (640 px) and 320 px reflow. It fails the build on any serious or critical finding, so accessibility bugs cannot be merged.
 
-**Portfolio demo:** [add your video link]
+[![a11y](https://github.com/quintoncolemantech-dev/accessibility-test-tool/actions/workflows/a11y.yml/badge.svg)](https://github.com/quintoncolemantech-dev/accessibility-test-tool/actions/workflows/a11y.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
+![13 serious/critical findings before, 0 after, at 3 screen widths](docs/demo.gif)
+
+*13 serious/critical findings before, 0 after, at 3 screen widths. Recorded from real runs of this code.*
 
 ## The problem
 Manual accessibility checks are slow and inconsistent, and zoom and reflow problems are easy to miss.
